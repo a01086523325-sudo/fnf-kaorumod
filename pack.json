@@ -1,0 +1,13 @@
+{
+  "name": "Kaoru Character & Week Mod",
+  "description": "Psych Engine 1.0.4 mod: Kaoru, Barefoot Bounce, Kaoru Week, and kaoru_stone stage.",
+  "restart": false,
+  "runsGlobally": false,
+  "color": [
+    174,
+    132,
+    195
+  ],
+  "discordRPC": "",
+  "iconFramerate": 10
+}

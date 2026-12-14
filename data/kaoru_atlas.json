@@ -1,0 +1,291 @@
+{
+  "frames": {
+    "kaoru_idle0000": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_idle0001": {
+      "frame": {
+        "x": 266,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_idle0002": {
+      "frame": {
+        "x": 532,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_idle0003": {
+      "frame": {
+        "x": 798,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_singLEFT0000": {
+      "frame": {
+        "x": 1064,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_singLEFT0001": {
+      "frame": {
+        "x": 0,
+        "y": 439,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_singDOWN0000": {
+      "frame": {
+        "x": 266,
+        "y": 439,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_singDOWN0001": {
+      "frame": {
+        "x": 532,
+        "y": 439,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_singUP0000": {
+      "frame": {
+        "x": 798,
+        "y": 439,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_singUP0001": {
+      "frame": {
+        "x": 1064,
+        "y": 439,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_singRIGHT0000": {
+      "frame": {
+        "x": 0,
+        "y": 878,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    },
+    "kaoru_singRIGHT0001": {
+      "frame": {
+        "x": 266,
+        "y": 878,
+        "w": 266,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 439
+      }
+    }
+  },
+  "animations": {
+    "idle": [
+      "kaoru_idle0000",
+      "kaoru_idle0001",
+      "kaoru_idle0002",
+      "kaoru_idle0003"
+    ],
+    "singLEFT": [
+      "kaoru_singLEFT0000",
+      "kaoru_singLEFT0001"
+    ],
+    "singDOWN": [
+      "kaoru_singDOWN0000",
+      "kaoru_singDOWN0001"
+    ],
+    "singUP": [
+      "kaoru_singUP0000",
+      "kaoru_singUP0001"
+    ],
+    "singRIGHT": [
+      "kaoru_singRIGHT0000",
+      "kaoru_singRIGHT0001"
+    ]
+  },
+  "meta": {
+    "image": "kaoru.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1330,
+      "h": 1317
+    },
+    "scale": "1",
+    "frameSize": {
+      "w": 266,
+      "h": 439
+    },
+    "layout": {
+      "columns": 5,
+      "rows": 3,
+      "occupiedCells": 12,
+      "emptyCells": [
+        12,
+        13,
+        14
+      ]
+    }
+  }
+}

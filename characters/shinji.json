@@ -1,0 +1,147 @@
+{
+  "animations": [
+    {
+      "anim": "idle",
+      "name": "shinji_idle",
+      "fps": 4,
+      "loop": true,
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singLEFT",
+      "name": "shinji_singLEFT",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0,
+        1
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singLEFTmiss",
+      "name": "shinji_singLEFTmiss",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singDOWN",
+      "name": "shinji_singDOWN",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0,
+        1
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singDOWNmiss",
+      "name": "shinji_singDOWNmiss",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singUP",
+      "name": "shinji_singUP",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0,
+        1
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singUPmiss",
+      "name": "shinji_singUPmiss",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singRIGHT",
+      "name": "shinji_singRIGHT",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0,
+        1
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    },
+    {
+      "anim": "singRIGHTmiss",
+      "name": "shinji_singRIGHTmiss",
+      "fps": 24,
+      "loop": false,
+      "indices": [
+        0
+      ],
+      "offsets": [
+        0,
+        0
+      ]
+    }
+  ],
+  "no_antialiasing": false,
+  "image": "characters/shinji",
+  "position": [
+    0,
+    0
+  ],
+  "healthicon": "shinji",
+  "flip_x": true,
+  "healthbar_colors": [
+    115,
+    82,
+    153
+  ],
+  "camera_position": [
+    0,
+    0
+  ],
+  "sing_duration": 4.0,
+  "scale": 1.0
+}

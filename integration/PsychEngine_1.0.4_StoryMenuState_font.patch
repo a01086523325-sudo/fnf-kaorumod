@@ -1,0 +1,14 @@
+--- a/source/states/StoryMenuState.hx
++++ b/source/states/StoryMenuState.hx
+@@ -415,7 +415,11 @@
+ 			curWeek = loadedWeeks.length - 1;
+ 
+ 		var leWeek:WeekData = loadedWeeks[curWeek];
+ 		WeekData.setDirectoryFromWeek(leWeek);
++		if (leWeek.fileName == "kaoru-week")
++			txtWeekTitle.font = Paths.font("PressStart2P-Regular.ttf");
++		else
++			txtWeekTitle.font = Paths.font("vcr.ttf");
+ 
+ 		var leName:String = Language.getPhrase('storyname_${leWeek.fileName}', leWeek.storyName);
+ 		txtWeekTitle.text = leName.toUpperCase();

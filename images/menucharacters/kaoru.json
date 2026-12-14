@@ -1,0 +1,12 @@
+{
+  "image": "kaoru",
+  "scale": 0.65,
+  "position": [
+    0,
+    0
+  ],
+  "idle_anim": "idle",
+  "confirm_anim": "confirm",
+  "flipX": false,
+  "antialiasing": true
+}

@@ -1,0 +1,11 @@
+{
+  "character": "kaoru",
+  "song": "Barefoot Bounce",
+  "stage_id": "kaoru_stone",
+  "appearance_stages": [
+    "kaoru_stone"
+  ],
+  "custom_stage_included": true,
+  "background_concept": "original stone-still anime boy statue in a school auditorium",
+  "note": "The exact named character requested could not be generated; the included background uses an original, non-franchise stone statue instead."
+}

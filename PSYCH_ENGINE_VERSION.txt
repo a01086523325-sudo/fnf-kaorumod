@@ -1,0 +1,2 @@
+Target engine: Friday Night Funkin' Psych Engine 1.0.4 (official tag 1.0.4)
+Install folder: <Psych Engine>/mods/KaoruMod/

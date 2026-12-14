@@ -1,0 +1,25 @@
+{
+  "songs": [
+    [
+      "Barefoot Bounce",
+      "kaoru",
+      [
+        174,
+        132,
+        195
+      ]
+    ]
+  ],
+  "weekCharacters": [
+    "kaoru",
+    "shinji",
+    "gf"
+  ],
+  "weekBackground": "stage",
+  "storyName": "A Stony Encore",
+  "weekBefore": "week1",
+  "weekName": "Kaoru Week",
+  "startUnlocked": true,
+  "hideStoryMode": false,
+  "hideFreeplay": false
+}
